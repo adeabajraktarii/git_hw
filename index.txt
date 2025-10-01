@@ -1,0 +1,25 @@
+Spotify Statistics 2025 (Last updated in September)
+
+Global User Demographics by Age and Region
+Spotify is now active in 184 countries, with its listener base distributed globally:
+
+Europe: 27% (182 million MAUs)
+Latin America: 22% (149 million MAUs)
+North America: 17% (115 million MAUs)
+Rest of World: 34% (230 million MAUs)
+Growth is fastest in emerging markets. Sub-Saharan Africa saw a 22% increase in MAUs year over year, India has 84 million users, and Asia-Pacific now represents more than a third of Spotify’s total base.
+
+Source: SimpleBeen, Search Logistics
+
+Daily and Monthly Active User Patterns
+Listening habits differ by region and device.
+
+Globally, 72% of sessions start on mobile, with desktop at 19% and smart speakers/wearables at 9%. 
+
+Mobile listening peaks at 8 a.m. and 6 p.m. on weekdays, while desktop use is highest during work hours. 
+
+On average, users stream 114 minutes a day, with Premium subscribers averaging 142 minutes. 
+
+Gen Z leads at 126 minutes daily, while Brazil tops the world with 2.4 hours per day.
+
+Source: SQL Magazine
