@@ -36,3 +36,24 @@ Zooming out, 2024 was Spotify’s first profitable year, with €15.7 billion ($
 Over the last twelve months, revenue reached $18.1 billion, confirming steady growth despite profitability remaining inconsistent.
 
 Source: Variety, Music Business Worldwide
+
+1	Bruno Mars	111,818,464
+2	The Weeknd	110,578,529
+3	Justin Bieber	99,081,909
+4	Lady Gaga	96,989,415
+5	Ed Sheeran	95,567,385
+6	Coldplay	94,930,997
+7	Rihanna	91,094,127
+8	Billie Eilish	88,782,757
+9	Taylor Swift	88,561,909
+10	David Guetta	81,111,347
+11	Drake	80,917,781
+12	Bad Bunny	79,332,960
+13	Ariana Grande	77,146,002
+14	Kendrick Lamar	75,105,478
+15	Calvin Harris	71,841,108
+16	Maroon 5	71,303,533
+17	SZA	68,800,126
+18	Post Malone	68,031,338
+19	Sabrina Carpenter	67,948,375
+20	J Balvin	67,799,989
